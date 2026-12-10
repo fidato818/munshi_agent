@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+.env.local
+public/gemini-key.txt
+public/demo-recording.mp4
+*.log
+.DS_Store

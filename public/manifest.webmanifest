@@ -1,0 +1,12 @@
+
+{
+  "name": "Munshi-Agent",
+  "short_name": "Munshi",
+  "description": "Your AI-powered personal chief of staff.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "orientation": "portrait",
+  "icons": []
+}
